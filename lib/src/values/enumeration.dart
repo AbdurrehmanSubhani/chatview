@@ -73,3 +73,15 @@ enum SuggestionItemsType {
 
   bool get isMultilineType => this == SuggestionItemsType.multiline;
 }
+
+enum BackgroundImageType {
+  network,
+  asset,
+  file;
+
+  bool get isNetworkType => this == BackgroundImageType.network;
+
+  bool get isAssetType => this == BackgroundImageType.asset;
+
+  bool get isFileType => this == BackgroundImageType.file;
+}

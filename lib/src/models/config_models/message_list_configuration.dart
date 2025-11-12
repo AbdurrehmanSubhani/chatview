@@ -32,6 +32,10 @@ class ChatBackgroundConfiguration {
   /// Provides background image of chat view.
   final String? backgroundImage;
 
+  /// Provides type of background image.
+  final BackgroundImageType? backgroundImageType;
+
+
   /// Provides padding of chat view.
   final EdgeInsetsGeometry? padding;
 
@@ -74,10 +78,12 @@ class ChatBackgroundConfiguration {
   /// Provides callback to sort message
   final MessageSorter? messageSorter;
 
+
   const ChatBackgroundConfiguration({
     this.defaultGroupSeparatorConfig,
     this.backgroundColor,
     this.backgroundImage,
+    this.backgroundImageType,
     this.height,
     this.width,
     this.groupSeparatorBuilder,

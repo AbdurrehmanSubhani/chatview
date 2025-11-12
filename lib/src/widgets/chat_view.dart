@@ -227,8 +227,12 @@ class _ChatViewState extends State<ChatView>
                     image: chatBackgroundConfig.backgroundImage != null
                         ? DecorationImage(
                             fit: BoxFit.fill,
-                            image: NetworkImage(
-                                chatBackgroundConfig.backgroundImage!),
+                            image: chatBackgroundConfig.backgroundImageType ==
+                                    BackgroundImageType.network
+                                ? NetworkImage(
+                                    chatBackgroundConfig.backgroundImage!)
+                                : AssetImage(
+                                    chatBackgroundConfig.backgroundImage!),
                           )
                         : null,
                   ),
